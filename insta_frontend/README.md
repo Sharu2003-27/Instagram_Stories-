@@ -1,16 +1,53 @@
-# React + Vite
+# Instagram Stories Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simplified, mobile-only Instagram Stories feature built with React and Vanilla CSS.
 
-Currently, two official plugins are available:
+## Demo Link
+[Live Demo](https://instagram-stories-clone-psi.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Story Tray**: Horizontally scrollable list of available stories with user avatars.
+- **Story Viewer**: Fullscreen viewer for immersive story viewing.
+- **Auto-Advance**: Stories automatically transition every 5 seconds.
+- **Manual Navigation**: 
+  - Tap the **left** side of the screen to go to the previous story.
+  - Tap the **right** side of the screen to go to the next story.
+- **Smart Loading**: Timer starts only after the story image has fully loaded.
+- **Interactive Progress Bars**: Visual indicators for story duration and progress.
 
-## React Compiler
+## Tech Stack
+- **React**: Functional components and Hooks (useState, useEffect).
+- **CSS**: Plain, modern CSS for styling (no external UI libraries).
+- **Vite**: Ultra-fast frontend build tool.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Demo Video
+Watch a walkthrough (3 minutes) of all major features of this app: [Loom Video Link](https://www.loom.com/share/0acfc910946f8075bf454ec794902119)
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js (v18 or higher recommended)
+- npm or yarn
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Sharu2003-27/Instagram_Stories-.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd insta_frontend
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running the App
+Start the development server:
+```bash
+npm run dev
+```
+
+## Contact
+For bugs or feature requests, please reach out to sharayu.borude@gmail.com
